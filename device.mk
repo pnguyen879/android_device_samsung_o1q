@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/samsung/t2q
+DEVICE_PATH := device/samsung/o1q
 
 # AAPT
 PRODUCT_AAPT_CONFIG := normal
@@ -55,7 +55,7 @@ PRODUCT_COPY_FILES += \
 
 # Ramdisk
 PRODUCT_PACKAGES += \
-    init.t2q.rc
+    init.o1q.rc
 
 # Secure Element
 PRODUCT_PACKAGES += \
@@ -91,4 +91,4 @@ PRODUCT_COPY_FILES += \
 $(call inherit-product, device/samsung/sm8350-common/common.mk)
 
 # inherit from the proprietary version
-$(call inherit-product, vendor/samsung/t2q/t2q-vendor.mk)
+$(call inherit-product, vendor/samsung/o1q/o1q-vendor.mk)

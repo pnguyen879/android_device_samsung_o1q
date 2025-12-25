@@ -1,5 +1,6 @@
-# All unpinned blobs below are extracted from t2qzhx-user 15 AP3A.240905.015.A2 G9960ZHUBHYD9 release-keys
+# All unpinned blobs below are extracted from o1quew-user 14 UP1A.231005.007 G991U1UEUAGXDE release-keys
 
+# ACDB
 vendor/etc/audconf/OPEN/Bluetooth_cal.acdb
 vendor/etc/audconf/OPEN/General_cal.acdb
 vendor/etc/audconf/OPEN/Global_cal.acdb
